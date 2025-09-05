@@ -1,0 +1,5 @@
+{
+  "name": "PlushSketch Studio",
+  "description": "A web application that allows users to draw custom plushie designs, instantly visualize them with various textures, and bring their unique creations to life.",
+  "requestFramePermissions": []
+}
